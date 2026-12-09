@@ -1,0 +1,8 @@
+{
+  "name": "سارینا پلاسکو",
+  "description": "پیش‌نمایش فروشگاه اینترنتی سارینا پلاسکو— فروش تکی و عمده انواع لوازم آشپزخانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

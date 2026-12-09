@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="272" rx="88" ry="15" fill="#DCE1E8"/>
+  <!-- Main Bin Body -->
+  <path d="M126 96H274L260 264C259.5 268.4 255.8 272 251.3 272H148.7C144.2 272 140.5 268.4 140 264L126 96Z" fill="#E8ECEF" stroke="#334155" stroke-width="3"/>
+  <!-- Vertical Texture Ribbing -->
+  <line x1="164" y1="112" x2="170" y2="254" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+  <line x1="200" y1="112" x2="200" y2="254" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+  <line x1="236" y1="112" x2="230" y2="254" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+  <!-- Top Lid -->
+  <path d="M118 82C118 72 126 66 136 66H264C274 66 282 72 282 82V96H118V82Z" fill="#475569" stroke="#1E293B" stroke-width="3"/>
+  <rect x="172" y="72" width="56" height="6" rx="3" fill="#94A3B8"/>
+  <!-- Stainless Foot Pedal -->
+  <rect x="174" y="256" width="52" height="14" rx="5" fill="#64748B" stroke="#1E293B" stroke-width="2.5"/>
+  <rect x="182" y="260" width="36" height="4" rx="2" fill="#E2E8F0"/>
+</svg>
